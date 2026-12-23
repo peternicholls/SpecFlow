@@ -2,6 +2,10 @@
 
 <!-- insert new changelog below this comment -->
 
+### [Unreleased] - 2026-12-23
+
+### Forked from the original Spec Flow repository, this changelog from here on above is maintained by Peter Nicholls. It tracks changes made to the forked repository and may include additional features, bug fixes, or modifications that are not present in the original Spec Flow project.
+
 ## [1.5.1] - 2026-12-15
 
 ### Deprecation

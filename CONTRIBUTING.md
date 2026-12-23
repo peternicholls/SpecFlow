@@ -1,6 +1,6 @@
-# Contributing to Spec Kit
+# Contributing to Spec Flow
 
-Hi there! We're thrilled that you'd like to contribute to Spec Kit. Contributions to this project are [released](https://help.github.com/articles/github-terms-of-service/#6-contributions-under-repository-license) to the public under the [project's open source license](LICENSE).
+Hi there! We're thrilled that you'd like to contribute to Spec Flow. Contributions to this project are [released](https://help.github.com/articles/github-terms-of-service/#6-contributions-under-repository-license) to the public under the [project's open source license](LICENSE).
 
 Please note that this project is released with a [Contributor Code of Conduct](CODE_OF_CONDUCT.md). By participating in this project you agree to abide by its terms.
 
@@ -11,7 +11,7 @@ These are one time installations required to be able to test your changes locall
 1. Install [Python 3.11+](https://www.python.org/downloads/)
 1. Install [uv](https://docs.astral.sh/uv/) for package management
 1. Install [Git](https://git-scm.com/downloads)
-1. Have an [AI coding agent available](https://github.github.io/spec-kit/integrations/index.html)
+1. Have an [AI coding agent available](https://github.github.io/specflow/integrations/index.html)
 
 <details>
 <summary><b>💡 Hint if you are using <code>VSCode</code> or <code>GitHub Codespaces</code> as your IDE</b></summary>
@@ -36,7 +36,7 @@ On [GitHub Codespaces](https://github.com/features/codespaces) it's even simpler
 > If your pull request introduces a large change that materially impacts the work of the CLI or the rest of the repository (e.g., you're introducing new templates, arguments, or otherwise major changes), make sure that it was **discussed and agreed upon** by the project maintainers. Pull requests with large changes that did not have a prior conversation and agreement will be closed.
 
 1. Fork and clone the repository
-1. Set up this checkout's `.venv` and editable install using the [local development guide](https://github.github.io/spec-kit/how-to/local-development.html)
+1. Set up this checkout's `.venv` and editable install using the [local development guide](https://github.github.io/specflow/how-to/local-development.html)
 1. Make sure the CLI works: `.venv/bin/specify --help` (PowerShell on Windows: `.\.venv\Scripts\specify.exe --help`)
 1. Create a new branch (see [Branch naming](#branch-naming) below)
 1. Make your change, add tests, and make sure everything still works
@@ -91,7 +91,7 @@ What counts as evidence:
 - **A reproduction or a linked real-world report** — a failing case, a stack trace, or a link to an issue where the problem actually occurred. "This could theoretically fail" reasoning on its own does not clear the gate.
 - **A regression test that fails on `main` and passes with your change** — this proves both that the problem is real and that your change fixes it.
 - **Scope discipline** — one concern per pull request. Split unrelated changes into separate PRs (see the [focused-change guidance](#submitting-a-pull-request) above); sprawling batch diffs are hard to review and slow to land.
-- **Disclosed AI assistance** — if any AI tooling was involved, disclose it and its extent per [AI contributions in Spec Kit](#ai-contributions-in-spec-kit).
+- **Disclosed AI assistance** — if any AI tooling was involved, disclose it and its extent per [AI contributions in Spec Flow](#ai-contributions-in-specflow).
 
 Speculative hardening is welcome, but it sits behind proven, evidence-backed work. If you can attach a reproduction and a failing test, your change moves to the front; if you can't yet, say so, and it will be queued rather than closed.
 
@@ -107,7 +107,7 @@ Triaged items are weighed across seven dimensions, each scored `0`–`2` (`0` ab
 | D4 — Test evidence | A regression test that fails on `main` and passes with the change |
 | D5 — Disclosure / understanding | AI use disclosed, and the author understands the change |
 | D6 — Cost vs. benefit | Value delivered against added complexity and maintenance cost |
-| D7 — Roadmap alignment | Fit with Spec Kit's goals and direction |
+| D7 — Roadmap alignment | Fit with Spec Flow's goals and direction |
 
 ### Triage and author labels
 
@@ -117,7 +117,7 @@ Verdict (one per item):
 
 | Label | Meaning |
 |---|---|
-| `triage-must-have` | Verdict: high-value, important work for Spec Kit — do first |
+| `triage-must-have` | Verdict: high-value, important work for Spec Flow — do first |
 | `triage-nice-to-have` | Verdict: evidence-backed fix or greenlit feature — land after review |
 | `triage-can-wait` | Verdict: valid and in-scope but deprioritized; held behind the evidence gate |
 | `triage-out-of-scope` | Verdict: won't land in core — invalid, duplicate, off-mission, or redirected to an extension |
@@ -198,12 +198,12 @@ short, descriptive, and kebab-case.
 
 ## Development workflow
 
-### Does Spec Kit use Spec Kit?
+### Does Spec Flow use Spec Flow?
 
-Yes — we dogfood Spec Kit while developing Spec Kit, especially for substantial
+Yes — we dogfood Spec Flow while developing Spec Flow, especially for substantial
 features and changes to the development workflow. Contributors are asked to test
 relevant changes through the Spec-Driven Development commands. The
-[feature assessment workflow](https://github.com/github/spec-kit/blob/main/.github/workflows/feature-assess.md)
+[feature assessment workflow](https://github.com/github/specflow/blob/main/.github/workflows/feature-assess.md)
 is currently the automated dogfooding path: its setup uses the CLI from the
 current checkout to initialize Copilot and install the `assess` extension, after
 which Copilot follows the generated assessment skills against feature requests.
@@ -219,9 +219,10 @@ enter repository history.
 
 ### Workflow expectations
 
-When working on spec-kit:
+When working on Spec Flow, please ensure that your changes are tested and validated. 
+This includes:
 
-1. Test changes with the `specify` CLI commands (`/speckit.specify`, `/speckit.plan`, `/speckit.tasks`) in your coding agent of choice
+1. Test changes with the `specify` CLI commands (`/specflow.specify`, `/specflow.plan`, `/specflow.tasks`) in your coding agent of choice
 2. Verify templates are working correctly in `templates/` directory
 3. Test script functionality in the `scripts/` directory
 4. Ensure memory files (`memory/constitution.md`) are updated if major process changes are made
@@ -269,12 +270,12 @@ For the smoothest review experience, validate changes in this order:
 
 Run this when you change agent metadata, context update scripts, or integration wiring.
 In PowerShell on Windows, use `.\.venv\Scripts\python.exe` instead of
-`.venv/bin/python`. Complete the [local environment setup](https://github.github.io/spec-kit/how-to/local-development.html#1-prepare-the-checkout)
+`.venv/bin/python`. Complete the [local environment setup](https://github.github.io/specflow/how-to/local-development.html#1-prepare-the-checkout)
 first.
 
 #### Running the full test suite
 
-Complete the [local environment setup](https://github.github.io/spec-kit/how-to/local-development.html#1-prepare-the-checkout),
+Complete the [local environment setup](https://github.github.io/specflow/how-to/local-development.html#1-prepare-the-checkout),
 then run `pytest` through this checkout's interpreter:
 
 ```bash
@@ -292,7 +293,7 @@ so Bash Unicode handling uses a UTF-8 locale.
 
 Install PowerShell 7+ and put `pwsh` on `PATH` to exercise the PowerShell
 cases. Without `pwsh`, those cases are skipped locally. Set
-`SPECKIT_TEST_REQUIRE_PWSH=1` (as CI does) to fail instead of skipping when
+`specflow_TEST_REQUIRE_PWSH=1` (as CI does) to fail instead of skipping when
 `pwsh` is missing. An installed host older than 7 fails the version check.
 
 Explicit environment paths prevent tests from importing another checkout's
@@ -343,13 +344,13 @@ check until a follow-up cleanup tightens the threshold.
 
 #### Testing setup
 
-Follow the [local development guide](https://github.github.io/spec-kit/how-to/local-development.html#1-prepare-the-checkout)
+Follow the [local development guide](https://github.github.io/specflow/how-to/local-development.html#1-prepare-the-checkout)
 to create this checkout's `.venv` and install it in editable mode. From the
-Spec Kit repository root, initialize a separate test project with that CLI:
+Spec Flow repository root, initialize a separate test project with that CLI:
 
 ```bash
-.venv/bin/specify init <temp-dir>/speckit-test --integration <agent>
-cd <temp-dir>/speckit-test
+.venv/bin/specify init <temp-dir>/specflow-test --integration <agent>
+cd <temp-dir>/specflow-test
 ```
 
 In PowerShell on Windows, use `.\.venv\Scripts\specify.exe` instead of
@@ -364,7 +365,7 @@ Any change that affects a slash command's behavior requires manually testing tha
 1. **Identify affected commands** — use the [prompt below](#determining-which-tests-to-run) to have your agent analyze your changed files and determine which commands need testing.
 2. **Set up a test project** — scaffold from your local branch (see [Testing setup](#testing-setup)).
 3. **Run each affected command** — invoke it in your agent, verify it completes successfully, and confirm it produces the expected output (files created, scripts executed, artifacts populated).
-4. **Run prerequisites first** — commands that depend on earlier commands (e.g., `/speckit.tasks` requires `/speckit.plan` which requires `/speckit.specify`) must be run in order.
+4. **Run prerequisites first** — commands that depend on earlier commands (e.g., `/specflow.tasks` requires `/specflow.plan` which requires `/specflow.specify`) must be run in order.
 5. **Report results** — paste the [reporting template](#reporting-results) into your PR with pass/fail for each command tested.
 
 #### Reporting results
@@ -378,7 +379,7 @@ Paste this into your PR:
 
 | Command tested | Notes |
 |----------------|-------|
-| `/speckit.command` | |
+| `/specflow.command` | |
 ```
 
 #### Determining which tests to run
@@ -394,7 +395,7 @@ invokes. Use these mapping rules:
 - templates/commands/X.md → the command it defines
 - scripts/bash/Y.sh or scripts/powershell/Y.ps1 → every command that invokes that script (grep templates/commands/ for the script name). Also check transitive dependencies: if the changed script is sourced by other scripts (e.g., common.sh is sourced by create-new-feature.sh, check-prerequisites.sh, setup-plan.sh), then every command invoking those downstream scripts is also affected
 - templates/Z-template.md → every command that consumes that template during execution
-- src/specify_cli/*.py → CLI commands (`specify init`, `specify check`, `specify extension *`, `specify preset *`); test the affected CLI command and, for init/scaffolding changes, at minimum test /speckit.specify
+- src/specify_cli/*.py → CLI commands (`specify init`, `specify check`, `specify extension *`, `specify preset *`); test the affected CLI command and, for init/scaffolding changes, at minimum test /specflow.specify
 - extensions/X/commands/* → the extension command it defines
 - extensions/X/scripts/* → every extension command that invokes that script
 - extensions/X/extension.yml or config-template.yml → every command in that extension. Also check if the manifest defines hooks (look for `hooks:` entries like `before_specify`, `after_implement`, etc.) — if so, the core commands those hooks attach to are also affected
@@ -415,20 +416,20 @@ Output in this format:
 
 Number each test sequentially (T1, T2, ...). List prerequisite tests first.
 
-- T1: /speckit.command — (reason)
-- T2: /speckit.command — (reason)
+- T1: /specflow.command — (reason)
+- T2: /specflow.command — (reason)
 ```
 
-## AI contributions in Spec Kit
+## AI contributions in Spec Flow
 
 > [!IMPORTANT]
 >
-> If you are using **any kind of AI assistance** to contribute to Spec Kit,
+> If you are using **any kind of AI assistance** to contribute to Spec Flow,
 > it must be disclosed in the pull request or issue.
 
-We welcome and encourage the use of AI tools to help improve Spec Kit! Many valuable contributions have been enhanced with AI assistance for code generation, issue detection, and feature definition.
+We welcome and encourage the use of AI tools to help improve Spec Flow! Many valuable contributions have been enhanced with AI assistance for code generation, issue detection, and feature definition.
 
-That being said, if you are using any kind of AI assistance (e.g., agents, ChatGPT) while contributing to Spec Kit,
+That being said, if you are using any kind of AI assistance (e.g., agents, ChatGPT) while contributing to Spec Flow,
 **this must be disclosed in the pull request or issue**. When AI assistance was used, the disclosure must name:
 
 - **The agent/tool** — e.g., GitHub Copilot, Claude Code, ChatGPT.
@@ -438,7 +439,7 @@ That being said, if you are using any kind of AI assistance (e.g., agents, ChatG
 
 If your PR responses or comments are being generated by an AI, disclose that as well, naming the same agent, model(s), settings/mode, and extent.
 
-As an exception, trivial spacing or typo fixes don't need to be disclosed, so long as the changes are limited to small parts of the code or short phrases. The catalog-submission issue forms (extension, preset, and bundle submissions) feed content-neutral validation automation rather than code review, so they carry no disclosure field and are exempt from this requirement. Spec Kit's own bundled agentic workflows (the automated bug-fix and community-catalog prompts under `.github/workflows/`) are likewise exempt: they run as a fixed, known agent and open draft PRs for maintainer review, so their agent identity is inherent to the workflow rather than self-declared per contribution.
+As an exception, trivial spacing or typo fixes don't need to be disclosed, so long as the changes are limited to small parts of the code or short phrases. The catalog-submission issue forms (extension, preset, and bundle submissions) feed content-neutral validation automation rather than code review, so they carry no disclosure field and are exempt from this requirement. Spec Flow's own bundled agentic workflows (the automated bug-fix and community-catalog prompts under `.github/workflows/`) are likewise exempt: they run as a fixed, known agent and open draft PRs for maintainer review, so their agent identity is inherent to the workflow rather than self-declared per contribution.
 The trivial-fix exception does not waive the disclosures below for agents acting
 on behalf of a contributor; the bundled workflows retain their exception.
 
@@ -499,7 +500,7 @@ When submitting AI-assisted contributions, please ensure they include:
 
 - **Clear disclosure of AI use** - You are transparent about AI use, naming the agent/tool, model(s), settings/mode, and the degree to which you're using it for the contribution
 - **Human understanding and testing** - You've personally tested the changes and understand what they do
-- **Clear rationale** - You can explain why the change is needed and how it fits within Spec Kit's goals
+- **Clear rationale** - You can explain why the change is needed and how it fits within Spec Flow's goals
 - **Concrete evidence** - Include test cases, scenarios, or examples that demonstrate the improvement
 - **Your own analysis** - Share your thoughts on the end-to-end developer experience
 
@@ -508,7 +509,7 @@ When submitting AI-assisted contributions, please ensure they include:
 We reserve the right to close contributions that appear to be:
 
 - Untested changes submitted without verification
-- Generic suggestions that don't address specific Spec Kit needs
+- Generic suggestions that don't address specific Spec Flow needs
 - Bulk submissions that show no human review or understanding
 
 ### Guidelines for success

@@ -2,16 +2,18 @@
 
 ## How to get help
 
-Please search existing [issues](https://github.com/github/spec-kit/issues) and [discussions](https://github.com/github/spec-kit/discussions) before creating new ones to avoid duplicates.
+Please search existing [issues](https://github.com/peternicholls/specflow/issues) and [discussions](https://github.com/peternicholls/specflow/discussions) before creating new ones to avoid duplicates.
 
 - Review the [README](./README.md) for getting started instructions and troubleshooting tips
 - Check the [comprehensive guide](./spec-driven.md) for detailed documentation on the Spec-Driven Development process
-- Ask in [GitHub Discussions](https://github.com/github/spec-kit/discussions) for questions about using Spec Kit or the Spec-Driven Development methodology
-- Open a [GitHub issue](https://github.com/github/spec-kit/issues/new) for bug reports and feature requests
+- Ask in [GitHub Discussions](https://github.com/peternicholls/specflow/discussions) for questions about using Spec Flow or the Spec-Driven Development methodology
+- Open a [GitHub issue](https://github.com/peternicholls/specflow/issues/new) for bug reports and feature requests
 
 ## Project Status
 
-**Spec Kit** is under active development and maintained by GitHub staff and the community. We will do our best to respond to support, feature requests, and community questions as time permits.
+**Spec Flow** is under active development. We have addapted Spec Kit's Spec-Driven Development methodology and workflow philpsophy to fit the needs of multi-agent AI coding workflows. We are actively working on improving the Spec Flow toolkit and we welcome contributions from the community to help us enhance the project. 
+
+The project is open source and maintained by Peter Nicholls and the community. We will do our best to respond to support, feature requests, and community questions as time permits.
 
 ## Python version support
 
@@ -19,7 +21,7 @@ Python compatibility, CI coverage, and regression fixes are maintained on a
 best-effort basis, subject to maintainer availability. This policy does not
 guarantee compatibility, a fix, or a response or resolution timeline.
 
-Spec Kit's minimum Python version is declared by `requires-python` in
+Spec Flow's minimum Python version is declared by `requires-python` in
 [`pyproject.toml`](./pyproject.toml). Support does not mean every supported
 Python and operating system combination is tested on every change:
 
@@ -49,6 +51,6 @@ When the minimum supported Python version reaches upstream end of life,
 advance both the touchstone and the minimum requirement to the next
 supported version, removing the end-of-life version from the full matrix.
 
-## GitHub Support Policy
+##  Support Policy
 
 Support for this project is limited to the resources listed above.
