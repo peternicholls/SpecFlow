@@ -1,24 +1,24 @@
 <div align="center">
-    <img src="https://raw.githubusercontent.com/github/spec-kit/main/media/logo_large.webp" alt="Spec Kit Logo" width="200" height="200"/>
-    <h1>🌱 Spec Kit</h1>
+    <!-- <img src="https://raw.githubusercontent.com/peternicholls/SpecFlow/main/media/logo_large.webp" alt="Spec Flow Logo" width="200" height="200"/> -->
+    <h1>Spec Flow<br />(A fork of 🌱 Spec Kit)</h1>
     <h3><em>Build with a spec, fix a bug, or assess an idea — with your coding agent.</em></h3>
 </div>
 
 <p align="center">
-    <a href="https://github.com/github/spec-kit/releases/latest"><img src="https://img.shields.io/github/v/release/github/spec-kit" alt="Latest Release"/></a>
-    <a href="https://github.com/github/spec-kit/stargazers"><img src="https://img.shields.io/github/stars/github/spec-kit?style=social" alt="GitHub stars"/></a>
-    <a href="https://github.com/github/spec-kit/blob/main/LICENSE"><img src="https://img.shields.io/github/license/github/spec-kit" alt="License"/></a>
+    <!-- <a href="https://github.com/peternicholls/SpecFlow/releases/latest"><img src="https://img.shields.io/github/v/release/peternicholls/SpecFlow" alt="Latest Release"/></a> -->
+    <!-- <a href="https://github.com/peternicholls/SpecFlow/stargazers"><img src="https://img.shields.io/github/stars/peternicholls/SpecFlow?style=social" alt="GitHub stars"/></a> -->
+    <a href="https://github.com/peternicholls/SpecFlow/blob/main/LICENSE"><img src="https://img.shields.io/github/license/peternicholls/SpecFlow" alt="License"/></a>
     <a href="https://github.github.io/spec-kit/"><img src="https://img.shields.io/badge/docs-GitHub_Pages-blue" alt="Documentation"/></a>
 </p>
 
 <p align="center">
     <strong>English</strong> ·
     <a href="./README.zh-CN.md">简体中文</a> ·
-    <a href="./README.ja.md">日本語</a> ·
-    <a href="./README.ko.md">한국어</a>
+    <!-- <a href="./README.ja.md">日本語</a> ·
+    <a href="./README.ko.md">한국어</a> -->
 </p>
 
-Spec Kit is an open source toolkit that gives AI coding agents structured
+SpecFlow is an open source toolkit that gives AI coding agents structured
 processes, reusable templates, and documented outcomes. Start with a ready-made
 process, customize it, or bring your own.
 
@@ -39,7 +39,7 @@ the primitives below let you adopt or create other processes.
 
 Spec Kit combines ready-to-use processes with composable mechanisms:
 
-| Capability | Spec Kit mechanism |
+| Capability | SpecFlow mechanism |
 | --- | --- |
 | Connect to or switch between coding agents | [Integration](https://github.github.io/spec-kit/integrations/index.html) |
 | Add a command, quality gate, or complete process | [Extension](https://github.github.io/spec-kit/extensions/overview.html) |
@@ -61,7 +61,7 @@ Spec Kit combines ready-to-use processes with composable mechanisms:
 
 Search the active catalogs with commands such as `specify extension search`,
 `specify preset search`, `specify workflow search`, and `specify bundle search`.
-Spec Kit includes community catalogs, and organizations can add their own
+SpecFlow includes community catalogs, and organizations can add their own
 curated sources. Catalog listings are not audits or endorsements, so review
 community source code before installing or running it.
 
@@ -75,7 +75,7 @@ and a supported AI coding agent on Linux, macOS, or Windows.
 The PowerShell scripts, the default on Windows, require
 [PowerShell 7+](https://github.github.io/spec-kit/installation.html#installing-powershell-7-or-later).
 
-Run these commands in your terminal to install Spec Kit and create a project.
+Run these commands in your terminal to install SpecFlow and create a project.
 This example uses GitHub Copilot.
 
 ```bash
@@ -229,42 +229,42 @@ the whole process.
 ## Documentation
 
 - [CLI reference](https://github.github.io/spec-kit/index.html#specify-cli) and [process commands](https://github.github.io/spec-kit/reference/agentic-sdd.html#command-overview)
-- [How-to guides](https://github.github.io/spec-kit/how-to/index.html) for applying Spec Kit to your project work
+- [How-to guides](https://github.github.io/spec-kit/how-to/index.html) for applying SpecFlow to your project work
 - [SDD philosophy](https://github.github.io/spec-kit/how-to/sdd.html), [full methodology](./spec-driven.md), and [evolving existing specs](https://github.github.io/spec-kit/how-to/evolving-specs.html)
 - [Project history](https://github.github.io/spec-kit/overview/history.html)
-- [How Spec Kit uses Spec Kit](./CONTRIBUTING.md#does-spec-kit-use-spec-kit)
+- [How SpecFlow uses Spec Flow](./CONTRIBUTING.md#does-spec-kit-use-spec-kit)
 
-## In the news
+<!-- ## In the news
 
 - [From User Story to Pull Request: Harness Engineering with GitHub Copilot](https://medium.com/@dkarthik2912/from-user-story-to-pull-request-harness-engineering-with-github-copilot-2a6cd8c51529) (November 30, 2026) — Dinesh Kumar shows how Spec Kit artifacts support a Copilot engineering workflow.
 - [How to set up GitHub Spec Kit (Windows, macOS and Linux)](https://www.pluginstackai.com/guides/spec-kit-setup/) (November 27, 2026) — PluginStack walks through installation and setup across supported platforms.
 - [Getting Started with GitHub Spec Kit](https://www.tvaidyan.com/2026/11/25/getting-started-with-github-spec-kit/) (November 25, 2026) — Tom Vaidyan walks through an orders CSV export using Spec Kit.
 - [Build Flappy Ghost with Spec Kit, GitHub Copilot and Test-Driven Development](https://cloud-authority.com/build-flappy-ghost-with-spec-kit-github-copilot-and-test-driven-development) (November 20, 2026) — Siddhesh Prabhugaonkar builds a browser game using Spec Kit and test-driven development.
-- [Spec Kit now stamps a version on every skill it generates. Here's why that matters](https://dev.to/louis_esterhuizen_8aa8bb8/spec-kit-now-stamps-a-version-on-every-skill-it-generates-heres-why-that-matters-25oe) (November 17, 2026) — Louis Esterhuizen explains the addition of version provenance to generated skills.
+- [Spec Kit now stamps a version on every skill it generates. Here's why that matters](https://dev.to/louis_esterhuizen_8aa8bb8/spec-kit-now-stamps-a-version-on-every-skill-it-generates-heres-why-that-matters-25oe) (November 17, 2026) — Louis Esterhuizen explains the addition of version provenance to generated skills. -->
 
 ## Star history
 
 <p align="center">
-    <a href="https://www.star-history.com/#github/spec-kit&Date">
+    <a href="https://www.star-history.com/#peternicholls/SpecFlow&Date">
         <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=github%2Fspec-kit&type=Date&theme=dark"/>
-            <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=github%2Fspec-kit&type=Date"/>
-            <img src="https://api.star-history.com/svg?repos=github%2Fspec-kit&type=Date" alt="Spec Kit star history chart"/>
+            <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=peternicholls%2FSpecFlow&type=Date&theme=dark"/>
+            <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=peternicholls%2FSpecFlow&type=Date"/>
+            <img src="https://api.star-history.com/svg?repos=peternicholls%2FSpecFlow&type=Date" alt="SpecFlow star history chart"/>
         </picture>
     </a>
 </p>
 
 <p align="center">
-    <em>Thanks to everyone who helps Spec Kit shine.</em>
+    <em>Thanks to everyone who helps SpecFlow shine.</em>
 </p>
 
 <a id="-support"></a>
 
 ## Support and contributing
 
-[Report a bug or request a feature](https://github.com/github/spec-kit/issues/new) ·
+[Report a bug or request a feature](https://github.com/peternicholls/SpecFlow/issues/new) ·
 [Contributing guide](./CONTRIBUTING.md) · [Code of conduct](./CODE_OF_CONDUCT.md)
 
 <a id="-license"></a>
 
-Spec Kit is [MIT licensed](./LICENSE).
+SpecFlow is [MIT licensed](./LICENSE).
